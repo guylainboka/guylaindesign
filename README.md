@@ -2,7 +2,7 @@
 
 # Hi 👋 I'm Guylain Boka
 
-**Responsable Transformation Digitale • Designer Graphique • Développeur Full-Stack & IA**
+**Responsable Transformation Digitale • Designer Graphique • Designer web . devellopeur wab & IA**
 
 ### <span style="color:#58a6ff">CEO @ DevTechPro | Web, Mobile (iOS/Android) & Solutions IA</span>
 
